@@ -48,6 +48,6 @@ The upstream JAR is not included in this repository.
 
 Cobblemon Journey Mounts was created by FactionVoid and is listed under the MIT License. This addon is unofficial and is not affiliated with or endorsed by FactionVoid, the Cobblemon team, or the Cobblemon: Ride On author. The original Journey Mounts project and its compatibility credits are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
-The original Journey Mounts profile data remains credited to its author and is distributed under the upstream MIT license. The converter and new project files are also MIT licensed.
+The original Journey Mounts profile data remains credited to its author and is distributed under the upstream MIT license. The converter, new project icon, and other port files are also distributed under this project's MIT license.
 
-AI assistance was used to inspect the upstream data, write the compatibility converter, and prepare the port documentation and metadata.
+AI assistance was used to inspect the upstream data, write the compatibility converter, prepare the port documentation and release metadata, and create the original project icon.

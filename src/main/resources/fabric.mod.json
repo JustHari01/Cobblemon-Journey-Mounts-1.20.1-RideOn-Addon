@@ -4,6 +4,7 @@
   "version": "1.0.0-1.20.1",
   "name": "Cobblemon Journey Mounts: Ride On Addon (UNOFFICIAL)",
   "description": "Unofficial 1.20.1 ride-profile compatibility addon for Cobblemon Ride On.",
+  "icon": "assets/journeymounts_rideon/icon.png",
   "authors": [
     "JustHari01"
   ],

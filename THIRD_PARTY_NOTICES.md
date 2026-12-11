@@ -3,7 +3,7 @@
 ## Cobblemon Journey Mounts
 
 - Original creator: FactionVoid
-- Upstream project: https://modrinth.com/datapack/cobblemon-journey-mounts
+- Upstream project: https://modrinth.com/mod/cobblemon-journey-mounts
 - Upstream CurseForge project: https://www.curseforge.com/minecraft/mc-mods/cobblemon-journey-mounts
 - Upstream license declared on the project page: MIT
 - Upstream release used for profile conversion: 1.7.2
