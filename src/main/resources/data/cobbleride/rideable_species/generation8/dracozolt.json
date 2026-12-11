@@ -1,0 +1,48 @@
+{
+  "name": "Dracozolt",
+  "enabled": true,
+  "offsets": {
+    "DEFAULT": {
+      "x": 0.0,
+      "y": -1.95,
+      "z": 0.1
+    },
+    "WALKING": {
+      "x": 0.05,
+      "y": -0.1,
+      "z": -0.15
+    },
+    "HOVERING": {
+      "x": 0.03,
+      "y": 0.25,
+      "z": -0.3
+    },
+    "SUSPENDED": {
+      "x": 0.03,
+      "y": 0.25,
+      "z": -0.3
+    },
+    "SWIMMING": {
+      "x": -0.04,
+      "y": -0.15,
+      "z": -0.2
+    },
+    "DIVING": {
+      "x": -0.04,
+      "y": -0.15,
+      "z": -0.2
+    },
+    "FLYING": {
+      "x": 0.0,
+      "y": -0.25,
+      "z": -0.25
+    }
+  },
+  "additionalSeats": [],
+  "shouldRiderSit": true,
+  "baseSpeedModifier": 1.0,
+  "landSpeedModifier": 0.9,
+  "waterSpeedModifier": 0.0,
+  "airSpeedModifier": 0.0,
+  "forms": []
+}

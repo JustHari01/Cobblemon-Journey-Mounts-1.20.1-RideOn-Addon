@@ -1,0 +1,48 @@
+{
+  "name": "Regieleki",
+  "enabled": true,
+  "offsets": {
+    "DEFAULT": {
+      "x": 0.0,
+      "y": -2.1011124,
+      "z": 0.1698776
+    },
+    "WALKING": {
+      "x": 0.0146938,
+      "y": 0.1902039,
+      "z": -0.6229806
+    },
+    "HOVERING": {
+      "x": 0.0531156,
+      "y": 0.9692655,
+      "z": -0.5634806
+    },
+    "FLYING": {
+      "x": 0.0531156,
+      "y": 0.9692655,
+      "z": -0.5634806
+    },
+    "SUSPENDED": {
+      "x": 0.000686,
+      "y": -0.0415845,
+      "z": -0.4097496
+    },
+    "SWIMMING": {
+      "x": 0.1416489,
+      "y": 0.4833477,
+      "z": -0.3131571
+    },
+    "DIVING": {
+      "x": 0.1416489,
+      "y": 0.4833477,
+      "z": -0.3131571
+    }
+  },
+  "additionalSeats": [],
+  "shouldRiderSit": true,
+  "baseSpeedModifier": 1.0,
+  "landSpeedModifier": 0.95,
+  "waterSpeedModifier": 0.95,
+  "airSpeedModifier": 1.5,
+  "forms": []
+}

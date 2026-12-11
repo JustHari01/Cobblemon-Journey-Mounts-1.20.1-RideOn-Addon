@@ -1,0 +1,48 @@
+{
+  "name": "Bellibolt",
+  "enabled": true,
+  "offsets": {
+    "DEFAULT": {
+      "x": 0.02,
+      "y": -2.0,
+      "z": 0.2
+    },
+    "WALKING": {
+      "x": -0.02,
+      "y": -0.1,
+      "z": -0.3
+    },
+    "HOVERING": {
+      "x": 0.02,
+      "y": 0.4,
+      "z": -0.55
+    },
+    "FLYING": {
+      "x": 0.02,
+      "y": 0.4,
+      "z": -0.55
+    },
+    "SUSPENDED": {
+      "x": -0.04,
+      "y": 0.5,
+      "z": -0.6
+    },
+    "SWIMMING": {
+      "x": 0.01,
+      "y": 0.45,
+      "z": -0.65
+    },
+    "DIVING": {
+      "x": 0.01,
+      "y": 0.45,
+      "z": -0.65
+    }
+  },
+  "additionalSeats": [],
+  "shouldRiderSit": true,
+  "baseSpeedModifier": 1.0,
+  "landSpeedModifier": 0.6,
+  "waterSpeedModifier": 0.0,
+  "airSpeedModifier": 1.45,
+  "forms": []
+}

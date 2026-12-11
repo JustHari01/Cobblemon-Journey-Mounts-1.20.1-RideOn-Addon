@@ -1,0 +1,48 @@
+{
+  "name": "Kingdra",
+  "enabled": true,
+  "offsets": {
+    "DEFAULT": {
+      "x": 0.0,
+      "y": -2.0,
+      "z": -0.1
+    },
+    "WALKING": {
+      "x": 0.05,
+      "y": -0.05,
+      "z": -0.05
+    },
+    "SWIMMING": {
+      "x": 0.05,
+      "y": -0.05,
+      "z": -0.05
+    },
+    "DIVING": {
+      "x": 0.05,
+      "y": -0.05,
+      "z": -0.05
+    },
+    "SUSPENDED": {
+      "x": 0.0,
+      "y": 0.3,
+      "z": -0.15
+    },
+    "HOVERING": {
+      "x": 0.0,
+      "y": 0.3,
+      "z": -0.15
+    },
+    "FLYING": {
+      "x": -0.05,
+      "y": -0.15,
+      "z": -0.1
+    }
+  },
+  "additionalSeats": [],
+  "shouldRiderSit": true,
+  "baseSpeedModifier": 1.0,
+  "landSpeedModifier": 0.0,
+  "waterSpeedModifier": 1.1,
+  "airSpeedModifier": 0.0,
+  "forms": []
+}

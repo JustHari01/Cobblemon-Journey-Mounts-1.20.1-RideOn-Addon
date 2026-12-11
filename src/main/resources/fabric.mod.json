@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "journeymounts_rideon",
+  "version": "1.0.0-1.20.1",
+  "name": "Cobblemon Journey Mounts: Ride On Addon (UNOFFICIAL)",
+  "description": "Unofficial 1.20.1 ride-profile compatibility addon for Cobblemon Ride On.",
+  "authors": [
+    "JustHari01"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/Cobblemon-Journey-Mounts-1.20.1-RideOn-Addon",
+    "issues": "https://github.com/JustHari01/Cobblemon-Journey-Mounts-1.20.1-RideOn-Addon/issues"
+  },
+  "license": "MIT",
+  "environment": "*",
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*",
+    "cobblemon": ">=1.5.2 <1.6",
+    "cobbleride": "*"
+  }
+}

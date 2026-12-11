@@ -1,0 +1,38 @@
+{
+  "name": "Grimmsnarl",
+  "enabled": true,
+  "offsets": {
+    "DEFAULT": {
+      "x": 0.0,
+      "y": -2.15,
+      "z": 0.05
+    },
+    "WALKING": {
+      "x": 0.06,
+      "y": -0.1,
+      "z": -0.15
+    },
+    "HOVERING": {
+      "x": 0.03,
+      "y": 0.35,
+      "z": -0.25
+    },
+    "SUSPENDED": {
+      "x": 0.03,
+      "y": 0.35,
+      "z": -0.25
+    },
+    "FLYING": {
+      "x": -0.03,
+      "y": -0.15,
+      "z": -0.2
+    }
+  },
+  "additionalSeats": [],
+  "shouldRiderSit": true,
+  "baseSpeedModifier": 1.0,
+  "landSpeedModifier": 0.7,
+  "waterSpeedModifier": 0.0,
+  "airSpeedModifier": 0.0,
+  "forms": []
+}

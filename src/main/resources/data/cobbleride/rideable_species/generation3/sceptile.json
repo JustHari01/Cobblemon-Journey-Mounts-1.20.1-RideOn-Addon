@@ -1,0 +1,48 @@
+{
+  "name": "Sceptile",
+  "enabled": true,
+  "offsets": {
+    "DEFAULT": {
+      "x": 0.0,
+      "y": -1.4,
+      "z": 0.0
+    },
+    "WALKING": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "HOVERING": {
+      "x": 0.0,
+      "y": 0.2,
+      "z": -0.15
+    },
+    "FLYING": {
+      "x": 0.0,
+      "y": 0.2,
+      "z": -0.15
+    },
+    "SUSPENDED": {
+      "x": 0.0,
+      "y": 0.2,
+      "z": -0.15
+    },
+    "SWIMMING": {
+      "x": 0.0,
+      "y": 0.2,
+      "z": -0.15
+    },
+    "DIVING": {
+      "x": 0.0,
+      "y": 0.2,
+      "z": -0.15
+    }
+  },
+  "additionalSeats": [],
+  "shouldRiderSit": true,
+  "baseSpeedModifier": 1.0,
+  "landSpeedModifier": 1.1,
+  "waterSpeedModifier": 0.0,
+  "airSpeedModifier": 0.0,
+  "forms": []
+}

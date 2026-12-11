@@ -1,0 +1,48 @@
+{
+  "name": "Talonflame",
+  "enabled": true,
+  "offsets": {
+    "DEFAULT": {
+      "x": 0.0,
+      "y": -1.45,
+      "z": 0.32
+    },
+    "WALKING": {
+      "x": -0.02,
+      "y": -0.1,
+      "z": -0.2
+    },
+    "HOVERING": {
+      "x": 0.04,
+      "y": -0.7,
+      "z": -0.24
+    },
+    "FLYING": {
+      "x": 0.06,
+      "y": -0.5,
+      "z": -0.74
+    },
+    "SUSPENDED": {
+      "x": 0.0,
+      "y": 0.7,
+      "z": -0.58
+    },
+    "SWIMMING": {
+      "x": -0.02,
+      "y": -0.1,
+      "z": -0.2
+    },
+    "DIVING": {
+      "x": -0.02,
+      "y": -0.1,
+      "z": -0.2
+    }
+  },
+  "additionalSeats": [],
+  "shouldRiderSit": true,
+  "baseSpeedModifier": 1.0,
+  "landSpeedModifier": 0.7,
+  "waterSpeedModifier": 0.0,
+  "airSpeedModifier": 1.3,
+  "forms": []
+}

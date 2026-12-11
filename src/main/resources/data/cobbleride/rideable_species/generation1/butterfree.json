@@ -1,0 +1,48 @@
+{
+  "name": "Butterfree",
+  "enabled": true,
+  "offsets": {
+    "DEFAULT": {
+      "x": 0.0047415,
+      "y": -1.6152971,
+      "z": 0.3546171
+    },
+    "WALKING": {
+      "x": -0.008548,
+      "y": -0.1050238,
+      "z": -0.2247865
+    },
+    "HOVERING": {
+      "x": 0.0342639,
+      "y": -0.8358822,
+      "z": -0.2508056
+    },
+    "FLYING": {
+      "x": 0.0515264,
+      "y": -0.4761233,
+      "z": -0.8073456
+    },
+    "SUSPENDED": {
+      "x": -0.0047415,
+      "y": 0.847822,
+      "z": -0.6315643
+    },
+    "SWIMMING": {
+      "x": -0.008548,
+      "y": -0.1050238,
+      "z": -0.2247865
+    },
+    "DIVING": {
+      "x": -0.008548,
+      "y": -0.1050238,
+      "z": -0.2247865
+    }
+  },
+  "additionalSeats": [],
+  "shouldRiderSit": true,
+  "baseSpeedModifier": 1.0,
+  "landSpeedModifier": 0.65,
+  "waterSpeedModifier": 0.0,
+  "airSpeedModifier": 0.95,
+  "forms": []
+}

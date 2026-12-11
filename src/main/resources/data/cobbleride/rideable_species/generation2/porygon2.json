@@ -1,0 +1,48 @@
+{
+  "name": "Porygon2",
+  "enabled": true,
+  "offsets": {
+    "DEFAULT": {
+      "x": 0.0,
+      "y": -0.95,
+      "z": -0.15
+    },
+    "WALKING": {
+      "x": 0.05,
+      "y": 0.05,
+      "z": 0.03
+    },
+    "HOVERING": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "FLYING": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "SUSPENDED": {
+      "x": -0.05,
+      "y": 0.05,
+      "z": 0.03
+    },
+    "SWIMMING": {
+      "x": 0.02,
+      "y": -0.05,
+      "z": 0.05
+    },
+    "DIVING": {
+      "x": 0.02,
+      "y": -0.05,
+      "z": 0.05
+    }
+  },
+  "additionalSeats": [],
+  "shouldRiderSit": true,
+  "baseSpeedModifier": 1.0,
+  "landSpeedModifier": 0.0,
+  "waterSpeedModifier": 0.0,
+  "airSpeedModifier": 0.7,
+  "forms": []
+}

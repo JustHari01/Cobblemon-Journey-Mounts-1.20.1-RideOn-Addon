@@ -1,0 +1,38 @@
+{
+  "name": "Yanmega",
+  "enabled": true,
+  "offsets": {
+    "DEFAULT": {
+      "x": 0.0,
+      "y": -1.05,
+      "z": 0.0
+    },
+    "WALKING": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "HOVERING": {
+      "x": 0.0,
+      "y": 0.25,
+      "z": -0.15
+    },
+    "FLYING": {
+      "x": 0.0,
+      "y": 0.25,
+      "z": -0.15
+    },
+    "SUSPENDED": {
+      "x": 0.0,
+      "y": 0.25,
+      "z": -0.15
+    }
+  },
+  "additionalSeats": [],
+  "shouldRiderSit": true,
+  "baseSpeedModifier": 1.0,
+  "landSpeedModifier": 0.42,
+  "waterSpeedModifier": 0.0,
+  "airSpeedModifier": 1.05,
+  "forms": []
+}

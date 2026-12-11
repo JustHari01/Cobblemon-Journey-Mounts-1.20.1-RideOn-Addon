@@ -1,0 +1,48 @@
+{
+  "name": "Dracovish",
+  "enabled": true,
+  "offsets": {
+    "DEFAULT": {
+      "x": 0.0,
+      "y": -1.9,
+      "z": 0.1
+    },
+    "WALKING": {
+      "x": 0.05,
+      "y": -0.1,
+      "z": -0.1
+    },
+    "HOVERING": {
+      "x": 0.02,
+      "y": 0.4,
+      "z": -0.3
+    },
+    "FLYING": {
+      "x": 0.02,
+      "y": 0.4,
+      "z": -0.3
+    },
+    "SUSPENDED": {
+      "x": -0.03,
+      "y": 0.55,
+      "z": -0.45
+    },
+    "SWIMMING": {
+      "x": 0.03,
+      "y": 0.65,
+      "z": -0.55
+    },
+    "DIVING": {
+      "x": 0.03,
+      "y": 0.65,
+      "z": -0.55
+    }
+  },
+  "additionalSeats": [],
+  "shouldRiderSit": true,
+  "baseSpeedModifier": 1.0,
+  "landSpeedModifier": 0.7,
+  "waterSpeedModifier": 1.05,
+  "airSpeedModifier": 0.0,
+  "forms": []
+}

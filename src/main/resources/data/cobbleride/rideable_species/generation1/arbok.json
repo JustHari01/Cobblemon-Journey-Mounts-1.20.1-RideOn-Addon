@@ -1,0 +1,48 @@
+{
+  "name": "Arbok",
+  "enabled": true,
+  "offsets": {
+    "DEFAULT": {
+      "x": 0.2679115,
+      "y": -0.5432107,
+      "z": 0.2811847
+    },
+    "WALKING": {
+      "x": -0.4302913,
+      "y": -0.0046317,
+      "z": -0.0388896
+    },
+    "HOVERING": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "FLYING": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "SUSPENDED": {
+      "x": -0.4302913,
+      "y": -0.0046317,
+      "z": -0.0388896
+    },
+    "SWIMMING": {
+      "x": -0.4302913,
+      "y": -0.0046317,
+      "z": -0.0388896
+    },
+    "DIVING": {
+      "x": -0.4302913,
+      "y": -0.0046317,
+      "z": -0.0388896
+    }
+  },
+  "additionalSeats": [],
+  "shouldRiderSit": true,
+  "baseSpeedModifier": 1.0,
+  "landSpeedModifier": 0.7,
+  "waterSpeedModifier": 0.0,
+  "airSpeedModifier": 0.0,
+  "forms": []
+}

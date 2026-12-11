@@ -1,0 +1,48 @@
+{
+  "name": "Toucannon",
+  "enabled": true,
+  "offsets": {
+    "DEFAULT": {
+      "x": 0.0,
+      "y": -1.5,
+      "z": 0.3
+    },
+    "WALKING": {
+      "x": -0.02,
+      "y": -0.1,
+      "z": -0.2
+    },
+    "HOVERING": {
+      "x": 0.03,
+      "y": -0.7,
+      "z": -0.2
+    },
+    "FLYING": {
+      "x": 0.05,
+      "y": -0.4,
+      "z": -0.7
+    },
+    "SUSPENDED": {
+      "x": 0.0,
+      "y": 0.7,
+      "z": -0.55
+    },
+    "SWIMMING": {
+      "x": -0.02,
+      "y": -0.1,
+      "z": -0.2
+    },
+    "DIVING": {
+      "x": -0.02,
+      "y": -0.1,
+      "z": -0.2
+    }
+  },
+  "additionalSeats": [],
+  "shouldRiderSit": true,
+  "baseSpeedModifier": 1.0,
+  "landSpeedModifier": 0.55,
+  "waterSpeedModifier": 0.0,
+  "airSpeedModifier": 0.85,
+  "forms": []
+}

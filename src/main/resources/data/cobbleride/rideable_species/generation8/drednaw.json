@@ -1,0 +1,48 @@
+{
+  "name": "Drednaw",
+  "enabled": true,
+  "offsets": {
+    "DEFAULT": {
+      "x": 0.0,
+      "y": -1.65,
+      "z": 0.1
+    },
+    "WALKING": {
+      "x": 0.06,
+      "y": -0.1,
+      "z": -0.15
+    },
+    "HOVERING": {
+      "x": 0.02,
+      "y": 0.3,
+      "z": -0.25
+    },
+    "SUSPENDED": {
+      "x": 0.02,
+      "y": 0.3,
+      "z": -0.25
+    },
+    "SWIMMING": {
+      "x": 0.04,
+      "y": 0.4,
+      "z": -0.35
+    },
+    "DIVING": {
+      "x": 0.04,
+      "y": 0.4,
+      "z": -0.35
+    },
+    "FLYING": {
+      "x": -0.02,
+      "y": -0.15,
+      "z": -0.2
+    }
+  },
+  "additionalSeats": [],
+  "shouldRiderSit": true,
+  "baseSpeedModifier": 1.0,
+  "landSpeedModifier": 0.85,
+  "waterSpeedModifier": 1.05,
+  "airSpeedModifier": 0.0,
+  "forms": []
+}

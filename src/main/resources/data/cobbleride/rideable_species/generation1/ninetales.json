@@ -1,0 +1,48 @@
+{
+  "name": "Ninetales",
+  "enabled": true,
+  "offsets": {
+    "DEFAULT": {
+      "x": 0.0,
+      "y": -1.1,
+      "z": 0.05
+    },
+    "SUSPENDED": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "HOVERING": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "FLYING": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "WALKING": {
+      "x": 0.02,
+      "y": -0.05,
+      "z": 0.02
+    },
+    "SWIMMING": {
+      "x": 0.02,
+      "y": -0.05,
+      "z": 0.02
+    },
+    "DIVING": {
+      "x": 0.02,
+      "y": -0.05,
+      "z": 0.02
+    }
+  },
+  "additionalSeats": [],
+  "shouldRiderSit": true,
+  "baseSpeedModifier": 1.0,
+  "landSpeedModifier": 1.15,
+  "waterSpeedModifier": 0.0,
+  "airSpeedModifier": 0.0,
+  "forms": []
+}

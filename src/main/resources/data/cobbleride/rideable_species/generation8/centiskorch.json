@@ -1,0 +1,38 @@
+{
+  "name": "Centiskorch",
+  "enabled": true,
+  "offsets": {
+    "DEFAULT": {
+      "x": 0.0,
+      "y": -1.9,
+      "z": 0.15
+    },
+    "WALKING": {
+      "x": 0.06,
+      "y": -0.1,
+      "z": -0.15
+    },
+    "HOVERING": {
+      "x": 0.03,
+      "y": 0.35,
+      "z": -0.3
+    },
+    "SUSPENDED": {
+      "x": 0.03,
+      "y": 0.35,
+      "z": -0.3
+    },
+    "FLYING": {
+      "x": -0.02,
+      "y": -0.2,
+      "z": -0.2
+    }
+  },
+  "additionalSeats": [],
+  "shouldRiderSit": true,
+  "baseSpeedModifier": 1.0,
+  "landSpeedModifier": 1.0,
+  "waterSpeedModifier": 0.0,
+  "airSpeedModifier": 0.0,
+  "forms": []
+}

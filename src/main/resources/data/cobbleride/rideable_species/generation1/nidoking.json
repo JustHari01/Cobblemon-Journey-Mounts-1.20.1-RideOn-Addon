@@ -1,0 +1,48 @@
+{
+  "name": "Nidoking",
+  "enabled": true,
+  "offsets": {
+    "DEFAULT": {
+      "x": 0.0,
+      "y": -0.5,
+      "z": 0.2
+    },
+    "HOVERING": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "FLYING": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "WALKING": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.05
+    },
+    "SUSPENDED": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.05
+    },
+    "SWIMMING": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.05
+    },
+    "DIVING": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.05
+    }
+  },
+  "additionalSeats": [],
+  "shouldRiderSit": true,
+  "baseSpeedModifier": 1.0,
+  "landSpeedModifier": 0.95,
+  "waterSpeedModifier": 0.0,
+  "airSpeedModifier": 0.0,
+  "forms": []
+}

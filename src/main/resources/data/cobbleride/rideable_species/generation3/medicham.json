@@ -1,0 +1,48 @@
+{
+  "name": "Medicham",
+  "enabled": true,
+  "offsets": {
+    "DEFAULT": {
+      "x": 0.0,
+      "y": -1.8,
+      "z": -0.05
+    },
+    "WALKING": {
+      "x": 0.04,
+      "y": -0.1,
+      "z": -0.1
+    },
+    "HOVERING": {
+      "x": 0.02,
+      "y": 0.3,
+      "z": -0.2
+    },
+    "SUSPENDED": {
+      "x": 0.02,
+      "y": 0.3,
+      "z": -0.2
+    },
+    "SWIMMING": {
+      "x": -0.03,
+      "y": 0.25,
+      "z": -0.25
+    },
+    "DIVING": {
+      "x": -0.03,
+      "y": 0.25,
+      "z": -0.25
+    },
+    "FLYING": {
+      "x": 0.0,
+      "y": -0.15,
+      "z": -0.1
+    }
+  },
+  "additionalSeats": [],
+  "shouldRiderSit": true,
+  "baseSpeedModifier": 1.0,
+  "landSpeedModifier": 1.0,
+  "waterSpeedModifier": 0.0,
+  "airSpeedModifier": 0.0,
+  "forms": []
+}

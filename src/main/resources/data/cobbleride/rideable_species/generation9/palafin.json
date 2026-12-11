@@ -1,0 +1,43 @@
+{
+  "name": "Palafin",
+  "enabled": true,
+  "offsets": {
+    "DEFAULT": {
+      "x": 0.0,
+      "y": -1.6,
+      "z": -0.1
+    },
+    "WALKING": {
+      "x": 0.08,
+      "y": -0.1,
+      "z": -0.15
+    },
+    "SUSPENDED": {
+      "x": -0.02,
+      "y": 0.2,
+      "z": -0.25
+    },
+    "SWIMMING": {
+      "x": 0.04,
+      "y": 0.3,
+      "z": -0.3
+    },
+    "DIVING": {
+      "x": 0.04,
+      "y": 0.3,
+      "z": -0.3
+    },
+    "FLYING": {
+      "x": -0.03,
+      "y": -0.2,
+      "z": -0.1
+    }
+  },
+  "additionalSeats": [],
+  "shouldRiderSit": true,
+  "baseSpeedModifier": 1.0,
+  "landSpeedModifier": 0.0,
+  "waterSpeedModifier": 1.2,
+  "airSpeedModifier": 0.0,
+  "forms": []
+}

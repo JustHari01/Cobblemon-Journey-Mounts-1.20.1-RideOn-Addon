@@ -1,0 +1,18 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.justhari01.journeymounts'
+version = '1.0.0-1.20.1'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
+
+tasks.withType(Jar).configureEach {
+    archiveBaseName = 'Cobblemon-Journey-Mounts-RideOn-Addon-UNOFFICIAL'
+    archiveVersion = project.version.toString()
+    duplicatesStrategy = DuplicatesStrategy.FAIL
+}

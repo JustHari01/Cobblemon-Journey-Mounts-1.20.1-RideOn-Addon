@@ -1,0 +1,38 @@
+{
+  "name": "Bruxish",
+  "enabled": true,
+  "offsets": {
+    "DEFAULT": {
+      "x": 0.0,
+      "y": -1.4,
+      "z": -0.1
+    },
+    "SWIMMING": {
+      "x": 0.06,
+      "y": -0.1,
+      "z": -0.15
+    },
+    "DIVING": {
+      "x": 0.06,
+      "y": -0.1,
+      "z": -0.15
+    },
+    "SUSPENDED": {
+      "x": 0.02,
+      "y": -0.2,
+      "z": -0.08
+    },
+    "FLYING": {
+      "x": -0.03,
+      "y": -0.15,
+      "z": -0.12
+    }
+  },
+  "additionalSeats": [],
+  "shouldRiderSit": true,
+  "baseSpeedModifier": 1.0,
+  "landSpeedModifier": 0.0,
+  "waterSpeedModifier": 1.1,
+  "airSpeedModifier": 0.0,
+  "forms": []
+}
